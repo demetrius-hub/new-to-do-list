@@ -8,25 +8,35 @@
 <body>
 <div class = "container">
     <div class = "header">
-        <span id = "main-label">ToDo List</span>
-        <span id = "case-counter"><b>${numberOfActiveRecords}</b> не выполнено | <b>${numberOfDoneRecords}</b> выполнено</span>
+        <table id = "table-header">
+            <tbody>
+            <tr>
+                <td>
+                    <span id = "main-label">ToDo List</span>
+                </td>
+                <td>
+                    <span id = "case-counter"><b>${numberOfActiveRecords}</b> не выполнено | <b>${numberOfDoneRecords}</b> выполнено</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
     </div>
     <hr id = "header-line">
     <div class = "filters">
         <form>
             <label>
                 <input type = "radio" name = "filters-radio" value = "Все" checked>
-                Все
+                <span id = "radio-all">Все</span>
             </label>
             <label>
                 <input type = "radio" name = "filters-radio" value = "Активные">
-                Активные
+                <span>Активные</span>
             </label>
             <label>
                 <input type = "radio" name = "filters-radio" value = "Выполненные">
-                Выполненные
+                <span>Выполненные</span>
             </label>
-            <input type = "submit" value="Принять">
+            <input id = "button-apply" type = "submit" value="Принять">
         </form>
     </div>
     <table class = "items">

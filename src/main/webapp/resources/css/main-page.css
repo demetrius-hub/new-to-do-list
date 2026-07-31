@@ -22,6 +22,10 @@ h1 {
 .header {
     padding: 21px 0 0 21px;
 }
+#table-header {
+    width: 100%;
+    padding-right: 21px;
+}
 #main-label {
     font-size: 24px;
     font-weight: bold;
@@ -39,6 +43,23 @@ h1 {
 .filters {
     padding: 21px 0 0 21px;
     text-align: center;
+    font-size: 12px;
+}
+#button-apply {
+    border: none;
+    background: dimgray;
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    color: white;
+    border-radius: 6px;
+    margin-left: 6px;
+    padding: 8px 10px 8px 10px;
+    cursor: pointer;
+    transition-duration: 0.2s;
+}
+#button-apply:hover {
+    background: lightgray;
 }
 .items {
     width: 90%;
@@ -71,9 +92,12 @@ h1 {
 #button-add {
     border: none;
     background: forestgreen;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    letter-spacing: 0.5px;
     color: white;
     border-radius: 6px;
-    padding: 9px 15px 9px 15px;
+    padding: 8px 15px 9px 15px;
     cursor: pointer;
     transition-duration: 0.2s;
 }
