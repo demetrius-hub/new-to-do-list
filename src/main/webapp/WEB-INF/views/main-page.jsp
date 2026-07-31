@@ -42,24 +42,24 @@
     <table class = "items">
         <tbody>
         <tr>
-            <td id = "first-column">Вынести мусор</td>
-            <td>V | X</td>
+            <td id = "first-column-items">Вынести мусор</td>
+            <td id = "second-column-items"><button id = "button-ok">&check;</button> | <button id = "button-delete">&times;</button></td>
         </tr>
         </tbody>
     </table>
     <table class = "items">
         <tbody>
         <tr>
-            <td id = "first-column">Купить хлеба</td>
-            <td>V | X</td>
+            <td id = "first-column-items">Купить хлеба</td>
+            <td id = "second-column-items"><button id = "button-ok">&check;</button> | <button id = "button-delete">&times;</button></td>
         </tr>
         </tbody>
     </table>
     <table class = "items">
         <tbody>
         <tr>
-            <td id = "first-column">Забрать товары</td>
-            <td>V | X</td>
+            <td id = "first-column-items">Забрать товары</td>
+            <td id = "second-column-items"><button id = "button-ok">&check;</button> | <button id = "button-delete">&times;</button></td>
         </tr>
         </tbody>
     </table>

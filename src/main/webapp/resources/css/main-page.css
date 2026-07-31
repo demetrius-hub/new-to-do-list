@@ -47,7 +47,7 @@ h1 {
 }
 #button-apply {
     border: none;
-    background: dimgray;
+    background: #919191;
     font-family: 'Roboto', sans-serif;
     font-size: 12px;
     letter-spacing: 0.5px;
@@ -59,7 +59,7 @@ h1 {
     transition-duration: 0.2s;
 }
 #button-apply:hover {
-    background: lightgray;
+    background: #AAAAAA;
 }
 .items {
     width: 90%;
@@ -70,9 +70,44 @@ h1 {
     box-shadow: 0 0 12px 0 rgba(34, 60, 80, 0.5);
     text-align: center;
 }
-#first-column {
+#first-column-items {
     text-align: left;
     padding-left: 21px;
+}
+#second-column-items {
+    text-align: right;
+    padding-right: 21px;
+}
+#button-ok {
+    border: none;
+    background: forestgreen;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    border-radius: 6px;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    transition-duration: 0.2s;
+}
+#button-ok:hover {
+    background: #2BAA2B;
+}
+#button-delete {
+    border: none;
+    background: darkred;
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
+    color: white;
+    border-radius: 6px;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    transition-duration: 0.2s;
+}
+#button-delete:hover {
+    background: #BA0101;
 }
 .input {
     margin: 21px 0 0 0;
@@ -102,5 +137,5 @@ h1 {
     transition-duration: 0.2s;
 }
 #button-add:hover {
-    background: limegreen;
+    background: #2BAA2B;
 }
