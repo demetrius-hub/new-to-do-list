@@ -9,7 +9,7 @@
 <div class = "container">
     <div class = "header">
         <span id = "main-label">ToDo List</span>
-        <span id = "case-counter"><b>2</b> не выполнено, <b></b> выполнено</span>
+        <span id = "case-counter"><b>${numberOfActiveRecords}</b> не выполнено | <b>${numberOfDoneRecords}</b> выполнено</span>
     </div>
     <hr id = "header-line">
     <div class = "filters">
