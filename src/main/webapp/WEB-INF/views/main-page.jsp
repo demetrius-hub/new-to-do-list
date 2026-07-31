@@ -2,8 +2,8 @@
 <html>
 <head>
     <title>ToDo List — Список дел</title>
-    <link rel="stylesheet" href="/resources/css/main-page.css">
-<%--    <link rel="icon" href="favicon.ico">--%>
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/resources/css/main-page.css">
+    <link rel="icon" href="${pageContext.request.contextPath}/resources/images/favicon.ico">
 </head>
 <body>
 <div class = "container">
@@ -12,7 +12,7 @@
             <tbody>
             <tr>
                 <td>
-                    <span id = "main-label">ToDo List</span>
+                    <img src="${pageContext.request.contextPath}/resources/images/logo.png" width="64" height="64"><span id = "main-label">ToDo List</span>
                 </td>
                 <td>
                     <span id = "case-counter"><b>${numberOfActiveRecords}</b> не выполнено | <b>${numberOfDoneRecords}</b> выполнено</span>
