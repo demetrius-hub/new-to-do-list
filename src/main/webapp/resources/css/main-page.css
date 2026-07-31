@@ -20,11 +20,20 @@ h1 {
     box-shadow: 0 0 50px 0 rgba(34, 60, 80, 0.3);
 }
 .header {
-    padding: 21px 0 0 21px;
+    padding: 21px 21px 0 21px;
 }
 #table-header {
     width: 100%;
-    padding-right: 21px;
+}
+#td-table-header {
+    width: 64px;
+}
+#td-case-table-header {
+    text-align: right;
+}
+#logo {
+    width: 64px;
+    height: 64px;
 }
 #main-label {
     font-size: 24px;
@@ -33,7 +42,6 @@ h1 {
 #case-counter {
     font-size: 12px;
     color: gray;
-    margin-left: 60%;
 }
 #header-line {
     margin: 21px 21px 0 21px;

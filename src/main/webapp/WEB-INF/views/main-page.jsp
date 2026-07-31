@@ -11,10 +11,13 @@
         <table id = "table-header">
             <tbody>
             <tr>
-                <td>
-                    <img src="${pageContext.request.contextPath}/resources/images/logo.png" width="64" height="64"><span id = "main-label">ToDo List</span>
+                <td id = "td-table-header">
+                    <img id = "logo" src="${pageContext.request.contextPath}/resources/images/logo.png">
                 </td>
                 <td>
+                    <span id = "main-label">ToDo List</span>
+                </td>
+                <td id = "td-case-table-header">
                     <span id = "case-counter"><b>${numberOfActiveRecords}</b> не выполнено | <b>${numberOfDoneRecords}</b> выполнено</span>
                 </td>
             </tr>
