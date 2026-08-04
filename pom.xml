@@ -18,6 +18,7 @@
     <maven.compiler.target>17</maven.compiler.target>
     <spring.version>5.3.29</spring.version> <!--Считается правилом хорошего тона прописывать версии именно в пропертес-->
     <servlet.version>4.0.1</servlet.version>
+    <jstl.version>1.2</jstl.version>
   </properties>
 
   <!--На начальном этапе подготовки приложения к дальнейшей разработке удаляем ненужные строки и внедряем две данные зависимости.-->
@@ -33,6 +34,12 @@
       <artifactId>javax.servlet-api</artifactId>
       <version>${servlet.version}</version> <!--Указываем переменную версии-->
       <scope>provided</scope>
+    </dependency>
+    <dependency>
+      <groupId>javax.servlet</groupId>
+      <artifactId>jstl</artifactId>
+      <version>${jstl.version}</version>
+      <scope>compile</scope>
     </dependency>
   </dependencies>
 

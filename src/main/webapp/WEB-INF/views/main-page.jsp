@@ -1,3 +1,4 @@
+<%@taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <html>
 <head>
@@ -42,30 +43,27 @@
             <input id = "button-apply" type = "submit" value="Принять">
         </form>
     </div>
-    <table class = "items">
-        <tbody>
-        <tr>
-            <td id = "first-column-items">Вынести мусор</td>
-            <td id = "second-column-items"><button id = "button-ok">&check;</button> | <button id = "button-delete">&times;</button></td>
-        </tr>
-        </tbody>
-    </table>
-    <table class = "items">
-        <tbody>
-        <tr>
-            <td id = "first-column-items">Купить хлеба</td>
-            <td id = "second-column-items"><button id = "button-ok">&check;</button> | <button id = "button-delete">&times;</button></td>
-        </tr>
-        </tbody>
-    </table>
-    <table class = "items">
-        <tbody>
-        <tr>
-            <td id = "first-column-items">Забрать товары</td>
-            <td id = "second-column-items"><button id = "button-ok">&check;</button> | <button id = "button-delete">&times;</button></td>
-        </tr>
-        </tbody>
-    </table>
+    <c:forEach items="${records}" var="record">
+<%--        <c:if test="${record.status == 'ACTIVE'}">--%>
+        <table class = "items">
+            <tbody>
+            <tr>
+                <td id = "first-column-items"><span class = "${record.status == 'DONE' ? 'record_style_don' : ''}">${record.title}</span></td>
+                <td id = "second-column-items">
+                    <form class = "record__controls-form">
+                        <button id = "button-ok" ${record.status == 'DONE' ? 'disabled' : ''}>&check;</button>
+                    </form>
+                </td>
+                <td id = "third-column-items">
+                    <form class = "record__controls-form">
+                        <button id = "button-delete">&times;</button>
+                    </form>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+<%--        </c:if>--%>
+    </c:forEach>
     <div class = "input">
         <center>
             <form id = "input-form">

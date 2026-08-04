@@ -14,7 +14,8 @@ public class RecordDao { // Относится к уровню доступа к
             Arrays.asList(
                     new Record("Вынести мусор", RecordStatus.DONE),
                     new Record("Купить хлеба", RecordStatus.DONE),
-                    new Record("Забрать товары", RecordStatus.ACTIVE)
+                    new Record("Сходить в качалку", RecordStatus.ACTIVE),
+                    new Record("Постирать одежду", RecordStatus.ACTIVE)
             )
     );
 

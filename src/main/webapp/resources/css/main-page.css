@@ -55,36 +55,48 @@ h1 {
 }
 #button-apply {
     border: none;
-    background: #919191;
+    background: forestgreen;
     font-family: 'Roboto', sans-serif;
     font-size: 12px;
     letter-spacing: 0.5px;
     color: white;
     border-radius: 6px;
     margin-left: 6px;
-    padding: 8px 10px 8px 10px;
+    padding: 6px 10px 6px 10px;
     cursor: pointer;
     transition-duration: 0.2s;
 }
 #button-apply:hover {
-    background: #AAAAAA;
+    background: #2BAA2B;
 }
 .items {
     width: 90%;
     height: 60px;
-    margin: auto;
-    margin-bottom: 6px;
+    margin: auto auto 6px auto;
     border-radius: 15px;
     box-shadow: 0 0 12px 0 rgba(34, 60, 80, 0.5);
-    text-align: center;
+    transition-duration: 0.2s;
+}
+.items:hover {
+    box-shadow: 0 0 24px 0 rgba(34, 60, 80, 0.5);
+}
+.record_style_don {
+    text-decoration: line-through;
+    text-decoration-color: red;
 }
 #first-column-items {
     text-align: left;
     padding-left: 21px;
 }
 #second-column-items {
-    text-align: right;
-    padding-right: 21px;
+    width: 0;
+    vertical-align: bottom;
+    padding: 15px 6px 0 0;
+}
+#third-column-items {
+    width: 0;
+    vertical-align: bottom;
+    padding: 15px 21px 0 0;
 }
 #button-ok {
     border: none;
@@ -101,6 +113,10 @@ h1 {
 }
 #button-ok:hover {
     background: #2BAA2B;
+}
+#button-ok:disabled {
+    background: #919191;
+    cursor: default;
 }
 #button-delete {
     border: none;
