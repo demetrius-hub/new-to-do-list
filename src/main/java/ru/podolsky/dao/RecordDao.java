@@ -27,4 +27,8 @@ public class RecordDao { // Относится к уровню доступа к
         */
         return new ArrayList<>(records);
     }
+
+    public void saveRecord(Record record) {
+        records.add(record);
+    }
 }

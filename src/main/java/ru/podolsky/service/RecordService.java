@@ -4,6 +4,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import ru.podolsky.dao.RecordDao;
 import ru.podolsky.entity.Record;
+import ru.podolsky.entity.RecordStatus;
 
 import java.util.List;
 
@@ -18,5 +19,9 @@ public class RecordService {
 
     public List<Record> findAllRecords() {
         return recordDao.findAllRecords();
+    }
+
+    public void saveRecord(String title) {
+        recordDao.saveRecord(new Record(title));
     }
 }

@@ -4,6 +4,8 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestMethod;
+import org.springframework.web.bind.annotation.RequestParam;
 import ru.podolsky.entity.Record;
 import ru.podolsky.entity.RecordStatus;
 import ru.podolsky.service.RecordService;
@@ -19,7 +21,7 @@ public class CommonController {
         this.recordService = recordService;
     }
 
-    @RequestMapping("/home") // Контроллер может обрабатывать запросы, которые идут по указанному адресу
+    @RequestMapping // Контроллер может обрабатывать запросы, которые идут по указанному адресу
     public String getMainPage(Model model) {
         List<Record> records = recordService.findAllRecords();
         int numberOfDoneRecords = (int) records.stream().filter(record -> record.getStatus() == RecordStatus.DONE).count();
@@ -28,5 +30,11 @@ public class CommonController {
         model.addAttribute("numberOfDoneRecords", numberOfDoneRecords);
         model.addAttribute("numberOfActiveRecords", numberOfActiveRecords);
         return "main-page";
+    }
+
+    @RequestMapping(value = "/add-record", method = RequestMethod.POST)
+    public String addRecord(@RequestParam String title) {
+        recordService.saveRecord(title);
+        return "redirect:/";
     }
 }

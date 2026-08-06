@@ -66,9 +66,9 @@
     </c:forEach>
     <div class = "input">
         <center>
-            <form id = "input-form">
+            <form action = "${pageContext.request.contextPath}/add-record" method = "post" class = "input-form">
                 <label>
-                    <input id = "add-new-item" type = "text" name = "addNewItem" placeholder="Введите название дела" autofocus>
+                    <input id = "add-new-item" type = "text" name = "title" placeholder="Введите название дела" autofocus>
                 </label>
                 <input id = "button-add" type = "submit" value="Добавить">
             </form>
