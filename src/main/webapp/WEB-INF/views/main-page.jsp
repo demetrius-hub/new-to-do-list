@@ -50,7 +50,8 @@
             <tr>
                 <td id = "first-column-items"><span class = "${record.status == 'DONE' ? 'record_style_don' : ''}">${record.title}</span></td>
                 <td id = "second-column-items">
-                    <form class = "record__controls-form">
+                    <form action = "${pageContext.request.contextPath}/make-record-done" method="post" class = "record__controls-form">
+                        <input type="hidden" name="title" value = "${record.title}">
                         <button id = "button-ok" ${record.status == 'DONE' ? 'disabled' : ''}>&check;</button>
                     </form>
                 </td>

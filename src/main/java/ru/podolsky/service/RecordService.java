@@ -7,6 +7,7 @@ import ru.podolsky.entity.Record;
 import ru.podolsky.entity.RecordStatus;
 
 import java.util.List;
+import java.util.Objects;
 
 @Service
 public class RecordService {
@@ -22,6 +23,11 @@ public class RecordService {
     }
 
     public void saveRecord(String title) {
-        recordDao.saveRecord(new Record(title));
+        if (!title.isBlank())
+            recordDao.saveRecord(new Record(title));
+    }
+
+    public void updateRecordStatus(String title, RecordStatus newStatus) {
+        recordDao.updateRecordStatus(title, newStatus);
     }
 }

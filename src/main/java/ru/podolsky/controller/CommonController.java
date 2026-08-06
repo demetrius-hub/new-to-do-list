@@ -37,4 +37,10 @@ public class CommonController {
         recordService.saveRecord(title);
         return "redirect:/";
     }
+
+    @RequestMapping(value = "/make-record-done", method = RequestMethod.POST)
+    public String makeRecordDone (@RequestParam String title) {
+        recordService.updateRecordStatus(title, RecordStatus.DONE);
+        return "redirect:/";
+    }
 }

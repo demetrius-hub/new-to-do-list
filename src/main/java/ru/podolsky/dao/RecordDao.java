@@ -12,10 +12,10 @@ import java.util.List;
 public class RecordDao { // Относится к уровню доступа к данным. Будет работать именно с данными.
     private final List<Record> records = new ArrayList<>(
             Arrays.asList(
-                    new Record("Вынести мусор", RecordStatus.DONE),
-                    new Record("Купить хлеба", RecordStatus.DONE),
-                    new Record("Сходить в качалку", RecordStatus.ACTIVE),
-                    new Record("Постирать одежду", RecordStatus.ACTIVE)
+                    new Record("Take out the trash", RecordStatus.ACTIVE),
+                    new Record("Buy bread", RecordStatus.ACTIVE),
+                    new Record("Go to the rocking chair", RecordStatus.ACTIVE),
+                    new Record("Wash clothes", RecordStatus.ACTIVE)
             )
     );
 
@@ -30,5 +30,14 @@ public class RecordDao { // Относится к уровню доступа к
 
     public void saveRecord(Record record) {
         records.add(record);
+    }
+
+    public void updateRecordStatus(String title, RecordStatus newStatus) {
+        for (Record item : records) {
+            if (item.getTitle().equals(title)) {
+                item.setStatus(newStatus);
+                break;
+            }
+        }
     }
 }
