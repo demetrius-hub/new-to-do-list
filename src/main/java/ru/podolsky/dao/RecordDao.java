@@ -32,12 +32,16 @@ public class RecordDao { // Относится к уровню доступа к
         records.add(record);
     }
 
-    public void updateRecordStatus(String title, RecordStatus newStatus) {
+    public void updateRecordStatus(int id, RecordStatus newStatus) {
         for (Record item : records) {
-            if (item.getTitle().equals(title)) {
+            if (item.getId() == id) {
                 item.setStatus(newStatus);
                 break;
             }
         }
+    }
+
+    public void deleteRecord(int id) {
+        records.removeIf(item -> item.getId() == id);
     }
 }

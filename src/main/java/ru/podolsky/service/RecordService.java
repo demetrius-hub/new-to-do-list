@@ -27,7 +27,11 @@ public class RecordService {
             recordDao.saveRecord(new Record(title));
     }
 
-    public void updateRecordStatus(String title, RecordStatus newStatus) {
-        recordDao.updateRecordStatus(title, newStatus);
+    public void updateRecordStatus(int id, RecordStatus newStatus) {
+        recordDao.updateRecordStatus(id, newStatus);
+    }
+
+    public void deleteRecord(int id) {
+        recordDao.deleteRecord(id);
     }
 }

@@ -43,28 +43,36 @@
             <input id = "button-apply" type = "submit" value="Принять">
         </form>
     </div>
-    <c:forEach items="${records}" var="record">
-<%--        <c:if test="${record.status == 'ACTIVE'}">--%>
-        <table class = "items">
-            <tbody>
-            <tr>
-                <td id = "first-column-items"><span class = "${record.status == 'DONE' ? 'record_style_don' : ''}">${record.title}</span></td>
-                <td id = "second-column-items">
-                    <form action = "${pageContext.request.contextPath}/make-record-done" method="post" class = "record__controls-form">
-                        <input type="hidden" name="title" value = "${record.title}">
-                        <button id = "button-ok" ${record.status == 'DONE' ? 'disabled' : ''}>&check;</button>
-                    </form>
-                </td>
-                <td id = "third-column-items">
-                    <form class = "record__controls-form">
-                        <button id = "button-delete">&times;</button>
-                    </form>
-                </td>
-            </tr>
-            </tbody>
-        </table>
-<%--        </c:if>--%>
-    </c:forEach>
+    <c:choose>
+        <c:when test="${not empty records}">
+            <c:forEach items="${records}" var="record">
+                <%--        <c:if test="${record.status == 'ACTIVE'}">--%>
+                <table class = "items">
+                    <tbody>
+                    <tr>
+                        <td id = "first-column-items"><span class = "${record.status == 'DONE' ? 'record_style_don' : ''}">${record.title}</span></td>
+                        <td id = "second-column-items">
+                            <form action = "${pageContext.request.contextPath}/make-record-done" method="post" class = "record__controls-form">
+                                <input type="hidden" name="id" value = "${record.id}">
+                                <button id = "button-ok" ${record.status == 'DONE' ? 'disabled' : ''}>&check;</button>
+                            </form>
+                        </td>
+                        <td id = "third-column-items">
+                            <form action="${pageContext.request.contextPath}/delete-record" method="post" class = "record__controls-form">
+                                <input type="hidden" name="id" value = "${record.id}">
+                                <button id = "button-delete">&times;</button>
+                            </form>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+                <%--        </c:if>--%>
+            </c:forEach>
+        </c:when>
+        <c:otherwise>
+            <span style="color:#cccccc">На данный момент у вас нет дел!</span>
+        </c:otherwise>
+    </c:choose>
     <div class = "input">
         <center>
             <form action = "${pageContext.request.contextPath}/add-record" method = "post" class = "input-form">

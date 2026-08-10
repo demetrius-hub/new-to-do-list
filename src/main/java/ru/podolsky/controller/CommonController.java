@@ -39,8 +39,14 @@ public class CommonController {
     }
 
     @RequestMapping(value = "/make-record-done", method = RequestMethod.POST)
-    public String makeRecordDone (@RequestParam String title) {
-        recordService.updateRecordStatus(title, RecordStatus.DONE);
+    public String makeRecordDone (@RequestParam int id) {
+        recordService.updateRecordStatus(id, RecordStatus.DONE);
+        return "redirect:/";
+    }
+
+    @RequestMapping(value = "/delete-record", method = RequestMethod.POST)
+    public String deleteRecord (@RequestParam int id) {
+        recordService.deleteRecord(id);
         return "redirect:/";
     }
 }
