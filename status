@@ -1,0 +1,83 @@
+[33mcommit 808f80c0ceb2cd0c09a313116728ee9e583ea70f[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: demetrius-hub <pdv1988en@ya.ru>
+Date:   Mon Aug 10 10:33:43 2026 +0300
+
+    Исправлен баг с дублирующимися записями.
+
+[33mcommit 1b48996dabd7f3b868203727291171bf2b23bcb8[m
+Author: demetrius-hub <pdv1988en@ya.ru>
+Date:   Sun Aug 9 09:50:24 2026 +0300
+
+    Добавлен файл application.properties
+
+[33mcommit 2a1ca52026e8eb7367483e198657a6eb7e8fb60b[m[33m ([m[1;31morigin/master[m[33m)[m
+Author: demetrius-hub <pdv1988en@ya.ru>
+Date:   Thu Aug 6 16:30:41 2026 +0300
+
+    Добавлена функция смены статуса с активной задачи на выполненную.
+
+[33mcommit 8cf339269295cf2a5928f27ebfe552148c3778e1[m
+Author: demetrius-hub <pdv1988en@ya.ru>
+Date:   Thu Aug 6 14:43:36 2026 +0300
+
+    Добавлена функция добавления новой записи.
+
+[33mcommit 2e30409129fdf108feb80841451cf551e66f7196[m
+Author: demetrius-hub <pdv1988en@ya.ru>
+Date:   Tue Aug 4 12:14:03 2026 +0300
+
+    Добавлено отображение представления завершённых дел в списке.
+
+[33mcommit 2903e0b5a64ac6ff7bee6b7c7b3cc0d3cde3bba7[m
+Author: demetrius-hub <pdv1988en@ya.ru>
+Date:   Fri Jul 31 17:11:42 2026 +0300
+
+    Правильно расчёсан header блок. Добавлен логотип.
+
+[33mcommit da22cffbc973055958683342d3d1c1ec3b58aeda[m
+Author: demetrius-hub <pdv1988en@ya.ru>
+Date:   Fri Jul 31 16:29:09 2026 +0300
+
+    Изменён цвет фона. Добавлен фавикон.
+
+[33mcommit 17cdbd23ec05616af156d0c35ef4d8c864acd229[m
+Author: demetrius-hub <pdv1988en@ya.ru>
+Date:   Fri Jul 31 16:07:06 2026 +0300
+
+    Доработан дизайн всех кнопок.
+
+[33mcommit 7dd79106d1c016c1b634cb327a8807281597ab2d[m
+Author: demetrius-hub <pdv1988en@ya.ru>
+Date:   Fri Jul 31 14:50:26 2026 +0300
+
+    Рассчёсан header. Добавлена таблица под логотип и case-counter. Изменён дизайн button-apply.
+
+[33mcommit 44c6b0fa3212ea633d8b6a443b506d4e0e1730de[m
+Author: demetrius-hub <pdv1988en@ya.ru>
+Date:   Fri Jul 31 14:20:41 2026 +0300
+
+    Оформлен дизайн кнопки 'Добавить'. Внедрён и настроен шрифт Roboto.
+
+[33mcommit 07e3617cc00111a0a5b724e45931e2a4fe1248f1[m
+Author: demetrius-hub <pdv1988en@ya.ru>
+Date:   Fri Jul 31 13:56:53 2026 +0300
+
+    Настроен паттерн проектирования MVC.
+
+[33mcommit 708e629902d2f9254bf8f81881fbdb419ef2bb44[m
+Author: demetrius-hub <pdv1988en@ya.ru>
+Date:   Fri Jul 31 11:25:56 2026 +0300
+
+    Добавлен файл .css. Перенесен необходимый код для данного файла. Добавлены и частично настроеный файлы Record и соответствующие.
+
+[33mcommit b34e99212cbe46ecd2462db89138958faa4a3fbf[m
+Author: demetrius-hub <pdv1988en@ya.ru>
+Date:   Thu Jul 30 09:19:14 2026 +0300
+
+    Настроен Application context, ViewResolver.
+
+[33mcommit 1cd5ac61e91d6d9f545fec05fd1aab964d5187d3[m
+Author: demetrius-hub <pdv1988en@ya.ru>
+Date:   Wed Jul 29 16:11:33 2026 +0300
+
+    Внедрены необходимые зависимости и предварительно настроен файл pom.xml. Настроен локальный сервер Tomcat.
